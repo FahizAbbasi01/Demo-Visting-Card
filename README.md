@@ -4,7 +4,7 @@ A one-page demo of a web-based digital business card. A visitor types a business
 
 ## Open it
 
-Open `index.html` in a browser. There is nothing to install or build. It needs internet for the fonts and the QR code library.
+Open `index.html` in a browser. There is nothing to install or build. Fonts and the QR code library are built in, so it also works offline.
 
 ## Set your WhatsApp number
 
@@ -29,3 +29,7 @@ The card options are in `PLANS`, just below it.
 - The businesses, contact details and product prices are samples.
 - Call, Message and Directions on the card are previews.
 - The page takes no payments and stores no orders. Photos stay in the visitor's browser.
+
+## Built in
+
+Fonts: Onest, DM Serif Display, Italiana, Anton and Fredoka (SIL Open Font License). QR codes: qrcode-generator by Kazuhiko Arase (MIT License).
