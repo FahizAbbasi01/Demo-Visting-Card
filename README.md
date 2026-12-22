@@ -1,38 +1,42 @@
 # Digital card demo
 
-A one-page demo of a web-based digital business card. A visitor types a business name, picks a business type, colours and photos, sees the card live, and prepares an order to send on WhatsApp.
+A web page where people make a digital business card for their own business, watch it open, and order it on WhatsApp.
 
-## Open it
+**Live page:** https://demo-visting-card.vercel.app/
 
-Open `index.html` in a browser. There is nothing to install or build. Fonts and the QR code library are built in, so it also works offline.
+## Change your settings
 
-## Set your WhatsApp number
+You only need one file: `settings.js`.
 
-In `index.html`, find this line near the start of the main script:
+1. Open [`settings.js`](settings.js) and press the pencil icon.
+2. Change the words between the quotes.
+3. Press **Commit changes**. The live page updates by itself.
 
-```js
-const SELLER={whatsapp:"",currency:"Rs"};
-```
+| Setting | What it is |
+|---|---|
+| `brand` | Your business name, shown at the top |
+| `whatsapp` | Your WhatsApp number with country code, such as `923001234567` |
+| `currency` | The sign shown before prices |
+| `business` | The sample card people see first |
+| `colours` | The colours people see first |
+| `site` | Your website address, used in shared card links |
 
-Put your number between the first quotes, digits only, with the country code. Example: `923001234567`. Until you do, WhatsApp asks the visitor to choose a contact.
+This repository is public, so use your business number.
 
-The card options are in `PLANS`, just below it.
+## Make a card for a client
 
-## Show only the card
+1. Open the live page and type the client's business name.
+2. Choose the colours and fill in the details.
+3. Press **Copy card link** and send it to the client.
 
-Add `#card` to the end of the page address to open straight into the full-screen customer view with the opening animation.
-
-## Put it online with GitHub Pages
-
-1. Open **Settings**, then **Pages**.
-2. Under **Source**, choose **Deploy from a branch**.
-3. Choose `main` and `/ (root)`, then **Save**.
+The link opens their card in full screen with the opening animation. The card details are inside the link, so do not put private details in it. Uploaded photos are not included.
 
 ## Good to know
 
-- The businesses, contact details and product prices are samples.
-- Call, Message and Directions on the card are previews.
+- The ready-made businesses, contact details and prices are samples.
+- Call, Message, Directions and ordering on the card are previews.
 - The page takes no payments and stores no orders. Photos stay in the visitor's browser.
+- To use it without the internet, download the files and open `index.html`.
 
 ## Built in
 
