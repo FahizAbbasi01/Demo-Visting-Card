@@ -14,8 +14,8 @@ window.CARD_SETTINGS = {
   business: "Restaurant",
 
   // The colours people see first:
-  // Pomegranate, Rose, Lagoon, Sky, Signal, Garden, Indigo, Sunset, Festival or Mango
-  colours: "Festival",
+  // Pomegranate, Rose, Lagoon, Sky, Signal, Garden, Indigo, Sunset, Festival, Mango or Royal
+  colours: "Royal",
 
   // Your website address, used in the card links you share
   site: "https://demo-visting-card.vercel.app/"

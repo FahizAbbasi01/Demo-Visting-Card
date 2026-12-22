@@ -5,12 +5,12 @@
 <meta name="description" content="Make a digital business card with your name, photos and products, and order it on WhatsApp.">
 <meta property="og:title" content="Make your digital card">
 <meta property="og:description" content="Type your business name and see your card open.">
-<meta name="theme-color" content="#d11a6b" id="tc">
+<meta name="theme-color" content="#1746d1" id="tc">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <style>
 /* The whole page wears the brand on the card: g ground, on text, k card sky, i ink, s light, a accent, oa text on accent */
-:root{color-scheme:light;--g:#d11a6b;--on:#fff;--k:#3fd0c8;--i:#2b0f3f;--s:#fff6fb;--a:#5b2ba8;--oa:#fff;--f:"DM Serif Display",Georgia,serif;
+:root{color-scheme:light;--g:#1746d1;--on:#fff;--k:#ffc83d;--i:#0d1b4c;--s:#fffaf0;--a:#1746d1;--oa:#fff;--f:"DM Serif Display",Georgia,serif;
 --paper:#fff;--ink:#17171a;--line:#c9c9ce}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
@@ -284,7 +284,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 <script src="settings.js"></script>
 <script>{
 // Your settings are in settings.js. These are used if that file is missing.
-const SET={brand:"Digital card demo",whatsapp:"",currency:"Rs",business:"Restaurant",colours:"Festival",site:location.href.split("#")[0],...window.CARD_SETTINGS};
+const SET={brand:"Digital card demo",whatsapp:"",currency:"Rs",business:"Restaurant",colours:"Royal",site:location.href.split("#")[0],...window.CARD_SETTINGS};
 const SELLER={whatsapp:String(SET.whatsapp).replace(/\D/g,"").replace(/^00/,""),currency:SET.currency};
 const PLANS=[
  {n:"Web card",d:"A link and a QR code."},
@@ -296,11 +296,11 @@ const VS=[["","Paper","Digital"],["New number","Print again","Change once"],["Ph
 const QA=[["Do customers need an app?","No. It opens in their phone browser."],["Can I change it later?","Yes. The link and QR code stay the same."],["Where do orders go?","To your WhatsApp."],["Which phones can tap?","Phones with NFC. Others scan the QR code."]];
 // ----------------------------------------
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),cash=n=>SELLER.currency+" "+Number(n||0).toLocaleString("en-US");
-const PAL=[["Pomegranate","#a3162e","#fff","#f6a623","#3b0a14","#fff1dc","#a3162e","#fff"],["Rose","#f0aebf","#4a1230","#8c2350","#4a1230","#fff0f4","#8c2350","#fff"],["Lagoon","#0f6f80","#fff","#a9e2e4","#0a3a45","#effafa","#ff7a66","#2b0a05"],["Sky","#8cc6f0","#0f2c4a","#f3c64f","#0f2c4a","#f3f9ff","#c7431f","#fff"],["Signal","#ffd21f","#161616","#e2231a","#161616","#fff","#161616","#ffd21f"],["Garden","#1d5a3c","#fff","#f7b7c5","#123524","#f4fbf3","#d8365d","#fff"],["Indigo","#2a3a9e","#fff","#b9c7f5","#141c52","#f3f5ff","#2a3a9e","#fff"],["Sunset","#ff7a4d","#3a0d33","#ffd166","#4a1145","#fff4e6","#b5245f","#fff"],["Festival","#d11a6b","#fff","#3fd0c8","#2b0f3f","#fff6fb","#5b2ba8","#fff"],["Mango","#ffb52e","#3a1d00","#17756e","#123b38","#fffaf0","#17756e","#fff"]];
+const PAL=[["Pomegranate","#a3162e","#fff","#f6a623","#3b0a14","#fff1dc","#a3162e","#fff"],["Rose","#f0aebf","#4a1230","#8c2350","#4a1230","#fff0f4","#8c2350","#fff"],["Lagoon","#0f6f80","#fff","#a9e2e4","#0a3a45","#effafa","#ff7a66","#2b0a05"],["Sky","#8cc6f0","#0f2c4a","#f3c64f","#0f2c4a","#f3f9ff","#c7431f","#fff"],["Signal","#ffd21f","#161616","#e2231a","#161616","#fff","#161616","#ffd21f"],["Garden","#1d5a3c","#fff","#f7b7c5","#123524","#f4fbf3","#d8365d","#fff"],["Indigo","#2a3a9e","#fff","#b9c7f5","#141c52","#f3f5ff","#2a3a9e","#fff"],["Sunset","#ff7a4d","#3a0d33","#ffd166","#4a1145","#fff4e6","#b5245f","#fff"],["Festival","#d11a6b","#fff","#3fd0c8","#2b0f3f","#fff6fb","#5b2ba8","#fff"],["Mango","#ffb52e","#3a1d00","#17756e","#123b38","#fffaf0","#17756e","#fff"],["Royal","#1746d1","#fff","#ffc83d","#0d1b4c","#fffaf0","#1746d1","#fff"]];
 const FONT=[["Classic",'"DM Serif Display",Georgia,serif'],["Fine",'Italiana,Georgia,serif'],["Strong",'Anton,Impact,sans-serif'],["Friendly",'Fredoka,"Trebuchet MS",sans-serif']];
 const v=x=>`fill="var(--${x})"`,sh='fill="#000" opacity=".16"',floor=`<rect y="188" width="400" height="32" ${v("i")}/>`;
 const T={
-food:{l:"Restaurant",pal:8,font:0,name:"Saffron House",tag:"Charcoal grill and slow-cooked curries",addr:"12 Canal Road",sv:[["Chicken karahi",1850],["Seekh kebab platter",1400],["Garlic naan",120]],
+food:{l:"Restaurant",pal:10,font:0,name:"Saffron House",tag:"Charcoal grill and slow-cooked curries",addr:"12 Canal Road",sv:[["Chicken karahi",1850],["Seekh kebab platter",1400],["Garlic naan",120]],
  art:`${floor}<g fill="none" stroke="var(--s)" stroke-width="9" stroke-linecap="round" opacity=".85"><path d="M160 72c-16-18 14-26 0-48M202 64c-16-18 14-30 0-54M244 72c-16-18 14-26 0-48"/></g><path d="M72 104H328C326 160 276 194 200 194S74 160 72 104Z" ${v("g")}/><path d="M328 104C326 160 276 194 200 194 262 176 284 146 286 104Z" ${sh}/><path d="M92 126q8 30 40 48" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".45"/><ellipse cx="200" cy="104" rx="128" ry="25" ${v("s")}/><ellipse cx="200" cy="105" rx="113" ry="19" fill="#c4501b"/><ellipse cx="160" cy="101" rx="29" ry="11" fill="#e98a3a"/><ellipse cx="222" cy="108" rx="33" ry="11" fill="#e98a3a"/><ellipse cx="262" cy="99" rx="21" ry="8" fill="#e98a3a"/><g fill="#4f8a3a"><ellipse cx="190" cy="97" rx="12" ry="4"/><ellipse cx="242" cy="105" rx="10" ry="4"/><ellipse cx="136" cy="107" rx="9" ry="3"/></g><path d="M40 98h34v14H48q-8 0-8-14ZM326 98h34q0 14-8 14h-26Z" ${v("i")}/>`},
 salon:{l:"Salon",pal:1,font:1,name:"Noor Studio",tag:"Hair, skin and bridal, by appointment",addr:"4 Garden Avenue",sv:[["Cut and blow-dry",2500],["Signature facial",4200],["Bridal trial",9000]],
  art:`<circle cx="196" cy="104" r="96" ${v("g")}/><circle cx="196" cy="104" r="82" ${v("s")}/><path d="M138 162 246 40q18 14 26 34L176 184q-22-6-38-22Z" fill="#fff" opacity=".8"/>${floor}<path d="M100 94q0-20 26-30v50h-26Z" fill="#e5486d"/><rect x="96" y="110" width="34" height="26" fill="#e9b44c"/><rect x="118" y="110" width="12" height="26" ${sh}/><rect x="90" y="134" width="46" height="58" rx="3" ${v("i")}/><rect x="97" y="140" width="6" height="44" rx="3" fill="#fff" opacity=".3"/><rect x="262" y="84" width="26" height="26" rx="3" fill="#e9b44c"/><rect x="240" y="108" width="70" height="84" rx="12" ${v("g")}/><path d="M290 108h8q12 0 12 12v60q0 12-12 12h-8Z" ${sh}/><rect x="250" y="134" width="40" height="30" ${v("s")}/>`},
@@ -335,8 +335,8 @@ const IC2={bag:'<path d="M5 8h14l1 13H4ZM9 8V6a3 3 0 0 1 6 0v2"/>',clock:'<circl
 const MORE={food:["We cook over charcoal every evening. Dine in, take away or order from this card.","12:00","23:30","","saffronhouse"],salon:["Hair, skin and bridal looks in a calm private studio. Please book ahead.","10:00","20:00","1","noorstudio"],clinic:["Check-ups, cleaning and whitening for adults and children. Message us to pick a time.","09:00","18:00","0","clearviewdental"],home:["We help you buy, sell or let a home, from first visit to signed papers.","10:00","19:00","0","keystonehomes"],gym:["Free weights, racks and coaching for every level. Come in for a day and try it.","06:00","23:00","","ironyard"],flor:["Fresh flowers tied by hand each morning. Order a day ahead for events.","08:00","20:00","","fernandpetal"],law:["Clear advice on tax, contracts and starting a company. Book a first meeting.","09:00","17:00","0","haleandpartners"],shop:["Write two short lines here. Say what you do and why people come to you.","10:00","20:00","","cornerandco"]};
 const more=k=>({about:MORE[k][0],hO:MORE[k][1],hC:MORE[k][2],off:MORE[k][3],ig:"@"+MORE[k][4],pay:"Cash, card, bank transfer"});
 const svg=k=>`<svg class="art" viewBox="0 0 400 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${T[k].art}</svg>`;
-const fresh=k=>({type:k,pal:T[k].pal,font:T[k].font,name:T[k].name,tag:T[k].tag,addr:T[k].addr,sv:T[k].sv.map(x=>[...x]),ph:[null,null,null],...more(k)});
-const KEY="card-studio-2",OLD="card-studio-1";let S,cart=[0,0,0],timer;
+const fresh=k=>({type:k,pal:T[k].pal,font:T[k].font,name:T[k].name,tag:T[k].tag,addr:T[k].addr,pick:false,sv:T[k].sv.map(x=>[...x]),ph:[null,null,null],...more(k)});
+const KEY="card-studio-2";let S,cart=[0,0,0],timer;
 const same=(a,b)=>String(a).trim().toLowerCase()===String(b).toLowerCase(),FIRST=Object.keys(T).find(k=>same(SET.business,T[k].l))||"food",hue=PAL.findIndex(p=>same(SET.colours,p[0]));if(hue>=0)T[FIRST].pal=hue;
 const base={...fresh(FIRST),cover:null,phone:"+1 212 555 0142",web:"example.com",plan:1,qty:1,oName:"",oPhone:"",note:""};
 const good=d=>d&&T[d.type]&&PAL[d.pal]&&FONT[d.font]&&PLANS[d.plan]&&Array.isArray(d.sv)&&d.sv.length===3&&Array.isArray(d.ph)&&[d.cover,...d.ph].every(x=>!x||/^data:image\/jpeg/.test(x));
@@ -476,7 +476,7 @@ function unpack(h){
 }
 let before=null;
 const start=d=>{
- let old;try{old=JSON.parse(localStorage.getItem(KEY));if(!old&&(old=JSON.parse(localStorage.getItem(OLD)))&&old.type==="food"&&old.pal===0)old.pal=8}catch{}
+ let old;try{old=JSON.parse(localStorage.getItem(KEY));/* a colour nobody picked follows settings.js */if(old&&!old.pick&&old.type===FIRST)old.pal=T[FIRST].pal}catch{}
  const keep=good(d?.S)?d.S:good({...base,...old})?old:{};S={...base,...more(keep?.type||FIRST),...keep};
  $("acts").innerHTML=Object.keys(ic).map(k=>`<button id="act-${k}" data-act="${k}"><i><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></i>${k}</button>`).join("");
  const I2={call:ic.Call,msg:ic.Message,pin:ic.Directions,user:ic.Save,...IC2};
@@ -488,7 +488,7 @@ const start=d=>{
  if(!route())opening();addEventListener("hashchange",()=>{if(location.hash.startsWith("#card"))route()});addEventListener("keydown",e=>{if(e.key==="Escape"&&$("stage").classList.contains("full"))full(false)});setInterval(openNow,30000);
  document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const x=b.dataset;
   if(x.t){const own=S.name!==T[S.type].name&&S.name.trim()?S.name:null,f=fresh(x.t);S={...S,...f,...(own?{name:own}:{})};cart=[0,0,0];paint(b,()=>{closeSheet();flip2(0);refocus(all);show();save()});return}
-  else if(x.p||x.f){if(x.p)S.pal=+x.p;else S.font=+x.f;paint(b,()=>{refocus(()=>{look();plans();sum()});save()});return}
+  else if(x.p||x.f){if(x.p){S.pal=+x.p;S.pick=true}else S.font=+x.f;paint(b,()=>{refocus(()=>{look();plans();sum()});save()});return}
   else if(x.tab){flip2(+x.tab);return}
   else if(x.a){cart[x.a]=(cart[x.a]+1)%10;refocus(items);fly(x.a);return}
   else if(x.act){({Call:()=>sheet("On the live card, this calls",S.phone),Message:()=>sheet("On the live card, this opens a chat with",S.phone),Directions:()=>sheet("On the live card, this opens a map to",S.addr),Save:()=>turn(true)})[x.act]();return}
