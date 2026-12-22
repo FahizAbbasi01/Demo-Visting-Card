@@ -4,7 +4,7 @@ window.CARD_SETTINGS = {
   brand: "Digital card demo",
 
   // Your WhatsApp number with country code. Example: "923001234567" (not 0300...)
-  whatsapp: "",
+  whatsapp: "923438879080",
 
   // Money sign shown before prices
   currency: "Rs",
