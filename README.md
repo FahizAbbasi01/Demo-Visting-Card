@@ -18,6 +18,10 @@ Put your number between the first quotes, digits only, with the country code. Ex
 
 The card options are in `PLANS`, just below it.
 
+## Show only the card
+
+Add `#card` to the end of the page address to open straight into the full-screen customer view with the opening animation.
+
 ## Put it online with GitHub Pages
 
 1. Open **Settings**, then **Pages**.
